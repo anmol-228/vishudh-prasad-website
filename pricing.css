@@ -1,0 +1,232 @@
+/* ---------------------------------------------
+   BASE SETTINGS
+--------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff8e1; /* Light cream background */
+  font-family: "Poppins", sans-serif;
+  color: #33221e; /* Default text color */
+  line-height: 1.6;
+}
+
+/* ---------------------------------------------
+   CUSTOM COLOR PALETTE
+--------------------------------------------- */
+:root {
+  --hero-orange: #f98c38;       /* Bright saffron */
+  --hero-orange-dark: #d97520;  /* Darker saffron for hover/focus */
+  --deep-maroon: #6a1b1a;       /* Deep maroon accent */
+  --deep-maroon-light: #8c2a28; /* Lighter maroon for hover */
+  --cream-light: #fff8e1;       /* Page background */
+  --text-dark: #33221e;         /* Primary text */
+  --text-muted: #6c6c6c;        /* Muted text */
+  --overlay-dark: rgba(0, 0, 0, 0.5); /* Hero overlay */
+}
+
+/* ---------------------------------------------
+   NAVBAR
+--------------------------------------------- */
+.navbar {
+  background-color: var(--hero-orange) !important;
+}
+
+.navbar-brand img {
+  object-fit: contain;
+}
+
+.navbar-brand,
+.nav-link,
+.navbar-toggler-icon {
+  color: #fff !important;
+}
+
+.navbar-brand span {
+  letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: #ffd54f !important; /* Soft gold */
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+.navbar-dark .navbar-toggler-icon {
+  filter: invert(100%);
+}
+
+.search-input {
+  width: 200px;
+  border-radius: 20px;
+  padding: 0.375rem 1rem;
+  border: 1px solid #ccc;
+}
+
+.search-input:focus {
+  border-color: var(--deep-maroon);
+  box-shadow: 0 0 0 0.2rem rgba(106, 27, 26, 0.25);
+}
+
+.btn-search {
+  background-color: var(--deep-maroon);
+  color: #fff;
+  border: 1px solid var(--deep-maroon);
+  border-radius: 20px;
+  padding: 0.375rem 1rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-search:hover,
+.btn-search:focus {
+  background-color: var(--deep-maroon-light);
+  border-color: var(--deep-maroon-light);
+  color: #fff;
+}
+
+.btn-primary {
+  background-color: #7f1d1d;
+  border: none;
+  border-radius: 0.5rem;
+}
+.btn-primary:hover {
+  background-color: #b91c1c;
+}
+.card-title.pricing-card-title {
+  font-size: 1.75rem;
+}
+
+.card-body ul li::before {
+  content: "✔️ ";
+  margin-right: 0.4em;
+  color: green;
+}
+
+.card-bg {
+  background-size: cover;
+  background-position: center;
+  color: #fff; /* fallback text color */
+  position: relative;
+  overflow: hidden;
+}
+
+.card-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.88); /* overlay to ensure readability */
+  z-index: 0;
+}
+
+.card-bg .card-body,
+.card-bg .card-header {
+  position: relative;
+  z-index: 1;
+}
+
+.card-heading{
+    color: black;
+    font-size: xx-large;
+    font-weight:900
+}
+
+.card-body{
+    color: black;
+    font-size: large;
+}
+
+/* Specific images for each card */
+.kesar-bg {
+  background-image: url('./images/kesar-peda.png');
+}
+
+.dhoodh-bg {
+  background-image: url('./images/Dhoodhpeda.jpg');
+}
+
+.kaju-bg {
+  background-image: url('./images/Kajupeda.png');
+}
+
+/* ---------------------------------------------
+   FOOTER
+--------------------------------------------- */
+footer {
+  background-color: #fafafa;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+.footer-link .nav-link {
+  color: var(--deep-maroon) !important;
+  padding-left: 0;
+  font-size: 0.95rem;
+}
+
+.footer-link .nav-link:hover,
+.footer-link .nav-link:focus {
+  color: #000 !important;
+  text-decoration: underline;
+}
+
+footer h5 {
+  color: var(--deep-maroon);
+  font-size: 1rem;
+}
+
+footer p,
+footer a {
+  color: var(--text-muted);
+}
+
+footer a:hover,
+footer a:focus {
+  color: var(--deep-maroon);
+  text-decoration: none;
+}
+
+/* ---------------------------------------------
+   RTL/Scrollbar (Optional Polish)
+--------------------------------------------- */
+::-webkit-scrollbar {
+  width: 8px;
+  background-color: var(--cream-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--deep-maroon);
+  border-radius: 4px;
+}
+
+/* ---------------------------------------------
+   UTILITY CLASSES (OPTIONAL)
+--------------------------------------------- */
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem !important;
+}
+
+.mt-3 {
+  margin-top: 1rem !important;
+}
+
+.py-5 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+
